@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output and generated caches
+dist/
+**/dist/
+build/
+**/build/
+.vite/
+**/.vite/
+artifacts/
+cache/
+typechain/
+typechain-types/
+coverage/
+coverage.json
+__pycache__/
+*.py[cod]
+
+# Local environment and runtime data
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+backend/data/
+blockchaindemo/data/
+backend/uploads/
+*.sqlite
+*.sqlite3
+*.db
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
